@@ -7,6 +7,6 @@ If both don’t believe the punishment is split between them
 
 		
 
-               **Belief	        Nonbelief**
-_Belief_	   5,5	          1,-5
-_Nonbelief _      -5, 1	          -1, -1
+                Belief	        Nonbelief
+Belief	         5,5	           1,-5
+Nonbelief       -5, 1	          -1, -1
